@@ -205,6 +205,12 @@ a {
 .interest_item svg {
   width: 2rem;
 }
+/* Contact links */
+.contact_info a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 /*social media*/
 .social_items {
   margin-top: 2rem;
